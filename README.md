@@ -1,6 +1,7 @@
 # Proyecto-Robotica-6F
 Aquì se encontrarà toda la informaciòn referente a la construcciòn de nuestro robot.
-Integrantes:
+
+··Integrantes:
 1. Cristian Ramirez
 2. Idekel Plaza
 3. Simon Patiño
